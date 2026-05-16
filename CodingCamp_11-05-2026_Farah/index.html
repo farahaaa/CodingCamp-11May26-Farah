@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+        <title>Expense Visualizer</title>
+
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+
+        <div class="container">
+            
+            <h1>Expense & Budget Visualizer</h1>
+            <button id="themeToggle">
+            Dark Mode
+            </button>
+
+            <!--Total Balance-->
+            <div class="balance-box">
+                <h3Total Balance</h3>
+                <h2 id="balance">Rp 0</h2>
+                <p id="warningMessage"></p>
+            </div>
+
+            <!-- Form -->
+             <div class="form-box">
+                <h3>Add Transaction</h3>
+                <select id="sortOption">
+
+                    <option value="">
+                        Sort By
+                    </option>
+
+                    <option value="amount">
+                        Amount
+                    </option>
+
+                    <option value="category">
+                        Category
+                    </option>
+                </select>
+
+                <input type="text" id="itemName" placeholder="Item Name">
+                <input type="number" id="amount" placeholder="Amount">
+
+                <select id="category">
+                    <option value="">Choose Category</option>
+                    <option value="Food">Food</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Fun">Fun</option>
+                </select>
+                    <button id="addBtn">Add Transaction</button>
+            </div>
+
+<div class="bottom-section">
+
+  <!-- Transaction -->
+  <div class="transaction-box">
+    <h3>Transactions</h3>
+
+    <ul id="transactionList"></ul>
+  </div>
+
+  <!-- Chart -->
+  <div class="chart-box">
+    <h3>Spending By Category</h3>
+
+    <canvas id="expenseChart"></canvas>
+  </div>
+
+</div>
+
+            <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+            <script src="js/script.js"></script>
+    </body>
+    </html>
